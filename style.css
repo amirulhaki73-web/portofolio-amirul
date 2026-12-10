@@ -865,7 +865,7 @@ body {
 .portfolio-track::-webkit-scrollbar { display: none; }
 
 .pcard {
-  flex: 0 0 330px;
+  flex: 0 0 400px;
   scroll-snap-align: start;
   background: #ffffff;
   border: 1px solid #e2e8f0;
@@ -879,7 +879,7 @@ body {
 }
 .pcard:hover { transform: translateY(-5px); border-color: #93c5fd; box-shadow: 0 16px 34px rgba(15, 23, 42, 0.12); }
 
-.pcard-img-wrap { position: relative; height: 195px; background: #f1f5f9; border-bottom: 1px solid #e2e8f0; }
+.pcard-img-wrap { position: relative; height: 210px; background: #f1f5f9; border-bottom: 1px solid #e2e8f0; }
 .pcard-img-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .pcard-chip {
   position: absolute;
@@ -889,13 +889,52 @@ body {
   color: #ffffff;
   font-size: 0.74rem;
   font-weight: 600;
-  padding: 4px 10px;
+  padding: 4px 11px;
   border-radius: 999px;
 }
 
-.pcard-body { padding: 20px; display: flex; flex-direction: column; flex: 1; }
-.pcard-body h3 { font-size: 1.1rem; color: #0f172a; margin-bottom: 8px; }
-.pcard-body p { font-size: 0.88rem; color: #475569; margin-bottom: 18px; flex: 1; }
+.pcard-body { padding: 22px; display: flex; flex-direction: column; flex: 1; }
+.pcard-body h3 { font-size: 1.14rem; color: #0f172a; margin-bottom: 8px; line-height: 1.35; }
+.pcard-body p { font-size: 0.88rem; color: #475569; margin-bottom: 14px; line-height: 1.62; }
+
+.pcard-specs {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 16px;
+  padding-top: 11px;
+  border-top: 1px solid #f1f5f9;
+  font-size: 0.81rem;
+  color: #64748b;
+  line-height: 1.45;
+}
+.pcard-specs span strong {
+  color: #334155;
+  font-weight: 600;
+}
+
+.pcard-bottom {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.pcard-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.pcard-pills span {
+  background: #f1f5f9;
+  color: #1e3a8a;
+  border: 1px solid #e2e8f0;
+  font-size: 0.74rem;
+  font-weight: 600;
+  padding: 4px 11px;
+  border-radius: 999px;
+}
 
 .btn-card-detail {
   align-self: flex-start;
@@ -1146,7 +1185,7 @@ body {
   .nav-item { font-size: 0.8rem; padding: 8px 12px; }
   .nav-mascot { width: 20px; height: 18px; top: -16px; }
   .folder-duo, .form-actions { grid-template-columns: 1fr; }
-  .pcard { flex: 0 0 86%; }
+  .pcard { flex: 0 0 88%; }
   .carousel-arrow { width: 36px; height: 36px; }
   .carousel-arrow.prev { left: -6px; }
   .carousel-arrow.next { right: -6px; }
